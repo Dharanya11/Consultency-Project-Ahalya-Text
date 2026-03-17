@@ -7,11 +7,11 @@
   "rewrites": [
     {
       "source": "/api/(.*)",
-      "destination": "https://ahalya-tex-backend.onrender.com/api/$1"
+      "destination": "https://consultency-project-ahalya-text.onrender.com/api/$1"
     },
     {
       "source": "/uploads/(.*)",
-      "destination": "https://ahalya-tex-backend.onrender.com/uploads/$1"
+      "destination": "https://consultency-project-ahalya-text.onrender.com/uploads/$1"
     },
     {
       "source": "/(.*)",
@@ -19,6 +19,6 @@
     }
   ],
   "env": {
-    "VITE_API_URL": "https://ahalya-tex-backend.onrender.com"
+    "VITE_API_URL": "https://consultency-project-ahalya-text.onrender.com"
   }
 }
